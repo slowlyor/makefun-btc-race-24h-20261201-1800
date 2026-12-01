@@ -1,9 +1,14 @@
 # makefun-btc-race-24h-20261201-1800
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/slowlyor/makefun-btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/slowlyor/makefun-btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A long-only momentum bot for make.fun's **Race a BTC trading bot live for 24 hours**
-(`btc-race-24h-20261201-1800`, $100 pot). It trades Coinbase Wrapped BTC (cbBTC)
-against USDC on 1-minute on-chain bars from an Orca Whirlpool, starting with
-$1,000 of paper money. Simulation only — no real funds.
+([btc-race-24h-20261201-1800](https://make.fun/bounty/btc-race-24h-20261201-1800), $100 pot).
+It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars from
+an Orca Whirlpool, starting with $1,000 of paper money. Simulation only — no real
+funds. Dev-window net PnL **+$31.93 USDC**.
 
 ## Strategy
 
@@ -35,17 +40,22 @@ below the entry fill. It buys with the full cash balance and never shorts.
 - `vendor/makefun-bars.ts` — the kit's bars-replay shim.
 - `.makefun/owner.json` — claim file naming the entry wallet.
 
-## Local grade
+## Run it
 
-From the unpacked kit directory:
+From the unpacked kit directory, grade the bot locally:
 
 ```
 node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver docker
 ```
 
-## Referral
+The bot needs no API keys and no network access at runtime — it reads the replay
+bars the kit driver supplies and emits orders deterministically, so the same
+command reproduces the same grade on any machine.
 
-Built for make.fun — referral code `vxw5vmyv` (https://make.fun/r/vxw5vmyv).
+## Links
+
+- Bounty: https://make.fun/bounty/btc-race-24h-20261201-1800
+- Referral: https://make.fun/?ref=vxw5vmyv&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800 (code `vxw5vmyv`)
 
 ## License
 
